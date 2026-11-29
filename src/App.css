@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-Open-Sans: "Open Sans", "sans-serif";
+    --font-Roboto: "Roboto", sans-serif;
+}
+
+* {
+    background: #ffcccc;
+}
+
+/* ── Global text contrast boost ── */
+body,
+#root {
+    color: #000000;
+}
+
+/* Make all regular text elements pure black */
+p,
+span,
+label,
+li,
+td,
+th,
+div,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+input,
+select,
+textarea,
+button,
+a {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Inputs & selects: force black text */
+input:not([type="range"]),
+select,
+textarea {
+    color: #000000 !important;
+}
+
+/* Labels always black */
+label {
+    color: #000000 !important;
+}
+
+/* Paragraph and spans that carry body text */
+p,
+li,
+td,
+th {
+    color: #000000;
+}
+
+/* Form placeholder: dull/soft grey so it doesn't look like typed text */
+input::placeholder,
+textarea::placeholder {
+    color: #b3ab96 !important;
+    opacity: 1;
+}
+
+/* Headings always pure black */
+h1,
+h2,
+h3,
+h4 {
+    color: #000000;
+}

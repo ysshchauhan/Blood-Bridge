@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+html,
+body {
+    background-color: #ffcccc !important;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+#root {
+    background-color: #ffcccc !important;
+}
+
+/* Hero overlay gradient + grid + glows */
+.bgImageGradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(248, 250, 252, 0) 0%, rgba(248, 250, 252, 1) 90%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.gridOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(to right, rgba(11, 29, 58, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 29, 58, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.glowBlob1 {
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 50vw;
+    height: 50vw;
+    background: radial-gradient(circle, rgba(0, 210, 135, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    animation: float 15s ease-in-out infinite alternate;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.glowBlob2 {
+    position: absolute;
+    bottom: -20%;
+    right: -10%;
+    width: 60vw;
+    height: 60vw;
+    background: radial-gradient(circle, rgba(11, 29, 58, 0.4) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    filter: blur(80px);
+    animation: float 20s ease-in-out infinite alternate-reverse;
+    z-index: 3;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-18px) scale(1.05);
+    }
+
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
